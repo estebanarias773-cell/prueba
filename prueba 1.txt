@@ -1,1 +1,1 @@
-print("por lo menos de cuatro palabras");
+print("por lo menos de cuatro palabras xd");
