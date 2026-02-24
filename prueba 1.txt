@@ -1,0 +1,1 @@
+print("por lo menos de cuatro palabras");
