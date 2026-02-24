@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 print("por lo menos de cuatro palabras xd y ya no se que cambiar");
+=======
+print("por lo menos de cuatro palabras");
+>>>>>>> parent of 9002caa (cambio 2)
